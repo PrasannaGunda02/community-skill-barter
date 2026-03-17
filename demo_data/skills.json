@@ -1,0 +1,296 @@
+[
+  {
+    "id": "web development",
+    "name": "Web Development",
+    "category": "Tech",
+    "availableMentors": 22
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "Tech",
+    "availableMentors": 1
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Tech",
+    "availableMentors": 21
+  },
+  {
+    "id": "data science",
+    "name": "Data Science",
+    "category": "Tech",
+    "availableMentors": 9
+  },
+  {
+    "id": "ui/ux design",
+    "name": "UI/UX Design",
+    "category": "Tech",
+    "availableMentors": 42
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "category": "Tech",
+    "availableMentors": 34
+  },
+  {
+    "id": "machine learning",
+    "name": "Machine Learning",
+    "category": "Tech",
+    "availableMentors": 1
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "category": "Tech",
+    "availableMentors": 3
+  },
+  {
+    "id": "c++",
+    "name": "C++",
+    "category": "Tech",
+    "availableMentors": 46
+  },
+  {
+    "id": "node.js",
+    "name": "Node.js",
+    "category": "Tech",
+    "availableMentors": 10
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "category": "Tech",
+    "availableMentors": 38
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "Tech",
+    "availableMentors": 36
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "Tech",
+    "availableMentors": 14
+  },
+  {
+    "id": "mobile app dev",
+    "name": "Mobile App Dev",
+    "category": "Tech",
+    "availableMentors": 47
+  },
+  {
+    "id": "guitar",
+    "name": "Guitar",
+    "category": "Creative",
+    "availableMentors": 17
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "category": "Creative",
+    "availableMentors": 36
+  },
+  {
+    "id": "video editing",
+    "name": "Video Editing",
+    "category": "Creative",
+    "availableMentors": 18
+  },
+  {
+    "id": "graphic design",
+    "name": "Graphic Design",
+    "category": "Creative",
+    "availableMentors": 37
+  },
+  {
+    "id": "animation",
+    "name": "Animation",
+    "category": "Creative",
+    "availableMentors": 13
+  },
+  {
+    "id": "singing",
+    "name": "Singing",
+    "category": "Creative",
+    "availableMentors": 36
+  },
+  {
+    "id": "painting",
+    "name": "Painting",
+    "category": "Creative",
+    "availableMentors": 18
+  },
+  {
+    "id": "illustration",
+    "name": "Illustration",
+    "category": "Creative",
+    "availableMentors": 20
+  },
+  {
+    "id": "3d modeling",
+    "name": "3D Modeling",
+    "category": "Creative",
+    "availableMentors": 32
+  },
+  {
+    "id": "interior design",
+    "name": "Interior Design",
+    "category": "Creative",
+    "availableMentors": 20
+  },
+  {
+    "id": "writing",
+    "name": "Writing",
+    "category": "Creative",
+    "availableMentors": 43
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "category": "Practical",
+    "availableMentors": 9
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga",
+    "category": "Practical",
+    "availableMentors": 10
+  },
+  {
+    "id": "public speaking",
+    "name": "Public Speaking",
+    "category": "Practical",
+    "availableMentors": 48
+  },
+  {
+    "id": "digital marketing",
+    "name": "Digital Marketing",
+    "category": "Practical",
+    "availableMentors": 19
+  },
+  {
+    "id": "spoken english",
+    "name": "Spoken English",
+    "category": "Practical",
+    "availableMentors": 43
+  },
+  {
+    "id": "personal finance",
+    "name": "Personal Finance",
+    "category": "Practical",
+    "availableMentors": 22
+  },
+  {
+    "id": "communication",
+    "name": "Communication",
+    "category": "Practical",
+    "availableMentors": 47
+  },
+  {
+    "id": "time management",
+    "name": "Time Management",
+    "category": "Practical",
+    "availableMentors": 28
+  },
+  {
+    "id": "seo",
+    "name": "SEO",
+    "category": "Practical",
+    "availableMentors": 16
+  },
+  {
+    "id": "sales",
+    "name": "Sales",
+    "category": "Practical",
+    "availableMentors": 9
+  },
+  {
+    "id": "english",
+    "name": "English",
+    "category": "Language",
+    "availableMentors": 14
+  },
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "category": "Language",
+    "availableMentors": 48
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "category": "Language",
+    "availableMentors": 50
+  },
+  {
+    "id": "hindi",
+    "name": "Hindi",
+    "category": "Language",
+    "availableMentors": 17
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "category": "Language",
+    "availableMentors": 31
+  },
+  {
+    "id": "japanese",
+    "name": "Japanese",
+    "category": "Language",
+    "availableMentors": 11
+  },
+  {
+    "id": "mandarin",
+    "name": "Mandarin",
+    "category": "Language",
+    "availableMentors": 24
+  },
+  {
+    "id": "entrepreneurship",
+    "name": "Entrepreneurship",
+    "category": "Business",
+    "availableMentors": 36
+  },
+  {
+    "id": "project management",
+    "name": "Project Management",
+    "category": "Business",
+    "availableMentors": 28
+  },
+  {
+    "id": "business strategy",
+    "name": "Business Strategy",
+    "category": "Business",
+    "availableMentors": 10
+  },
+  {
+    "id": "financial modeling",
+    "name": "Financial Modeling",
+    "category": "Business",
+    "availableMentors": 35
+  },
+  {
+    "id": "accounting",
+    "name": "Accounting",
+    "category": "Business",
+    "availableMentors": 17
+  },
+  {
+    "id": "leadership",
+    "name": "Leadership",
+    "category": "Business",
+    "availableMentors": 11
+  },
+  {
+    "id": "negotiation",
+    "name": "Negotiation",
+    "category": "Business",
+    "availableMentors": 28
+  }
+]

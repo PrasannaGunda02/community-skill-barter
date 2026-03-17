@@ -1,0 +1,162 @@
+[
+  {
+    "id": "notif1",
+    "userId": "u11",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Aditya Menon",
+    "read": true,
+    "createdAt": "2026-03-14T02:09:16.357Z"
+  },
+  {
+    "id": "notif2",
+    "userId": "u17",
+    "type": "Reminder",
+    "message": "Reminder: Session today at 6 PM",
+    "read": true,
+    "createdAt": "2026-03-12T05:20:41.957Z"
+  },
+  {
+    "id": "notif3",
+    "userId": "u14",
+    "type": "Reminder",
+    "message": "Reminder: Session today at 6 PM",
+    "read": true,
+    "createdAt": "2026-03-13T05:03:52.380Z"
+  },
+  {
+    "id": "notif4",
+    "userId": "u1",
+    "type": "System",
+    "message": "Your profile is getting views! Update your bio to get more matches.",
+    "read": true,
+    "createdAt": "2026-03-12T16:37:54.724Z"
+  },
+  {
+    "id": "notif5",
+    "userId": "u14",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Priya Gupta",
+    "read": true,
+    "createdAt": "2026-03-12T03:38:10.120Z"
+  },
+  {
+    "id": "notif6",
+    "userId": "u13",
+    "type": "System",
+    "message": "Your profile is getting views! Update your bio to get more matches.",
+    "read": true,
+    "createdAt": "2026-03-14T00:10:33.193Z"
+  },
+  {
+    "id": "notif7",
+    "userId": "u13",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Priya Kumar",
+    "read": true,
+    "createdAt": "2026-03-11T13:22:09.020Z"
+  },
+  {
+    "id": "notif8",
+    "userId": "u5",
+    "type": "System",
+    "message": "Your profile is getting views! Update your bio to get more matches.",
+    "read": false,
+    "createdAt": "2026-03-14T05:06:41.707Z"
+  },
+  {
+    "id": "notif9",
+    "userId": "u10",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Aarohi Menon",
+    "read": true,
+    "createdAt": "2026-03-11T12:43:39.227Z"
+  },
+  {
+    "id": "notif10",
+    "userId": "u26",
+    "type": "Reminder",
+    "message": "Reminder: Session today at 6 PM",
+    "read": true,
+    "createdAt": "2026-03-13T22:47:58.373Z"
+  },
+  {
+    "id": "notif11",
+    "userId": "u2",
+    "type": "System",
+    "message": "Your profile is getting views! Update your bio to get more matches.",
+    "read": false,
+    "createdAt": "2026-03-13T14:46:01.701Z"
+  },
+  {
+    "id": "notif12",
+    "userId": "u17",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Dev Singh",
+    "read": false,
+    "createdAt": "2026-03-14T01:49:19.166Z"
+  },
+  {
+    "id": "notif13",
+    "userId": "u23",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Neha Gupta",
+    "read": true,
+    "createdAt": "2026-03-11T19:22:14.612Z"
+  },
+  {
+    "id": "notif14",
+    "userId": "u3",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Ravi Nair",
+    "read": false,
+    "createdAt": "2026-03-13T02:49:45.205Z"
+  },
+  {
+    "id": "notif15",
+    "userId": "u6",
+    "type": "Exchange Request",
+    "message": "New skill exchange request received from Ravi Nair",
+    "read": false,
+    "createdAt": "2026-03-11T09:52:05.810Z"
+  },
+  {
+    "id": "notif16",
+    "userId": "u26",
+    "type": "Message",
+    "message": "You have a new message from Ravi Menon",
+    "read": false,
+    "createdAt": "2026-03-13T19:37:03.465Z"
+  },
+  {
+    "id": "notif17",
+    "userId": "u28",
+    "type": "Reminder",
+    "message": "Reminder: Session today at 6 PM",
+    "read": true,
+    "createdAt": "2026-03-13T16:21:50.706Z"
+  },
+  {
+    "id": "notif18",
+    "userId": "u23",
+    "type": "System",
+    "message": "Your profile is getting views! Update your bio to get more matches.",
+    "read": true,
+    "createdAt": "2026-03-12T05:06:26.640Z"
+  },
+  {
+    "id": "notif19",
+    "userId": "u29",
+    "type": "Reminder",
+    "message": "Reminder: Session today at 6 PM",
+    "read": false,
+    "createdAt": "2026-03-13T00:21:44.376Z"
+  },
+  {
+    "id": "notif20",
+    "userId": "u29",
+    "type": "Message",
+    "message": "You have a new message from Priya Gupta",
+    "read": false,
+    "createdAt": "2026-03-11T12:49:26.698Z"
+  }
+]

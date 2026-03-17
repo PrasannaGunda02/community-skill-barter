@@ -1,0 +1,202 @@
+[
+  {
+    "id": "msg1",
+    "conversationId": "conv1",
+    "senderId": "u1",
+    "senderName": "Rahul Sharma",
+    "receiverId": "u2",
+    "receiverName": "Ananya Reddy",
+    "text": "Hi Ananya! I saw you want to learn React. I can help.",
+    "timestamp": "2026-03-14T04:58:31.156Z"
+  },
+  {
+    "id": "msg2",
+    "conversationId": "conv1",
+    "senderId": "u2",
+    "senderName": "Ananya Reddy",
+    "receiverId": "u1",
+    "receiverName": "Rahul Sharma",
+    "text": "Great! I can teach you Yoga basics in return.",
+    "timestamp": "2026-03-14T05:00:11.156Z"
+  },
+  {
+    "id": "msg3",
+    "conversationId": "conv1",
+    "senderId": "u1",
+    "senderName": "Rahul Sharma",
+    "receiverId": "u2",
+    "receiverName": "Ananya Reddy",
+    "text": "Sounds like a deal!",
+    "timestamp": "2026-03-14T05:01:51.156Z"
+  },
+  {
+    "id": "msg4",
+    "conversationId": "conv11",
+    "senderId": "u22",
+    "senderName": "Rahul Mehta",
+    "receiverId": "u23",
+    "receiverName": "Vikram Pandey",
+    "text": "Hey, are we still on for our Digital Marketing session?",
+    "timestamp": "2026-03-08T04:12:01.816Z"
+  },
+  {
+    "id": "msg5",
+    "conversationId": "conv6",
+    "senderId": "u6",
+    "senderName": "Anil Reddy",
+    "receiverId": "u4",
+    "receiverName": "Riya Menon",
+    "text": "Hey, are we still on for our Writing session?",
+    "timestamp": "2026-03-10T12:08:12.215Z"
+  },
+  {
+    "id": "msg6",
+    "conversationId": "conv9",
+    "senderId": "u27",
+    "senderName": "Ravi Pandey",
+    "receiverId": "u20",
+    "receiverName": "Aditya Nair",
+    "text": "Hey, are we still on for our Sales session?",
+    "timestamp": "2026-03-12T14:23:32.468Z"
+  },
+  {
+    "id": "msg7",
+    "conversationId": "conv10",
+    "senderId": "u29",
+    "senderName": "Ravi Reddy",
+    "receiverId": "u24",
+    "receiverName": "Priya Bose",
+    "text": "Hey, are we still on for our Node.js session?",
+    "timestamp": "2026-03-13T10:20:04.359Z"
+  },
+  {
+    "id": "msg8",
+    "conversationId": "conv4",
+    "senderId": "u20",
+    "senderName": "Aditya Nair",
+    "receiverId": "u30",
+    "receiverName": "Ravi Nair",
+    "text": "Hey, are we still on for our C++ session?",
+    "timestamp": "2026-03-10T01:04:09.300Z"
+  },
+  {
+    "id": "msg9",
+    "conversationId": "conv2",
+    "senderId": "u1",
+    "senderName": "Priya Gupta",
+    "receiverId": "u5",
+    "receiverName": "Dev Singh",
+    "text": "Hey, are we still on for our Machine Learning session?",
+    "timestamp": "2026-03-11T00:31:42.174Z"
+  },
+  {
+    "id": "msg10",
+    "conversationId": "conv11",
+    "senderId": "u29",
+    "senderName": "Ravi Reddy",
+    "receiverId": "u19",
+    "receiverName": "Aarohi Menon",
+    "text": "Hey, are we still on for our Node.js session?",
+    "timestamp": "2026-03-13T11:28:55.677Z"
+  },
+  {
+    "id": "msg11",
+    "conversationId": "conv5",
+    "senderId": "u3",
+    "senderName": "Riya Rao",
+    "receiverId": "u30",
+    "receiverName": "Ravi Nair",
+    "text": "Hey, are we still on for our 3D Modeling session?",
+    "timestamp": "2026-03-12T00:55:39.502Z"
+  },
+  {
+    "id": "msg12",
+    "conversationId": "conv6",
+    "senderId": "u12",
+    "senderName": "Ravi Verma",
+    "receiverId": "u1",
+    "receiverName": "Priya Gupta",
+    "text": "Hey, are we still on for our Communication session?",
+    "timestamp": "2026-03-13T16:26:29.248Z"
+  },
+  {
+    "id": "msg13",
+    "conversationId": "conv6",
+    "senderId": "u8",
+    "senderName": "Priya Nair",
+    "receiverId": "u4",
+    "receiverName": "Riya Menon",
+    "text": "Hey, are we still on for our Docker session?",
+    "timestamp": "2026-03-08T09:20:41.736Z"
+  },
+  {
+    "id": "msg14",
+    "conversationId": "conv10",
+    "senderId": "u11",
+    "senderName": "Pooja Gupta",
+    "receiverId": "u17",
+    "receiverName": "Ravi Menon",
+    "text": "Hey, are we still on for our SQL session?",
+    "timestamp": "2026-03-10T09:27:16.375Z"
+  },
+  {
+    "id": "msg15",
+    "conversationId": "conv3",
+    "senderId": "u20",
+    "senderName": "Aditya Nair",
+    "receiverId": "u12",
+    "receiverName": "Ravi Verma",
+    "text": "Hey, are we still on for our C++ session?",
+    "timestamp": "2026-03-11T14:46:18.848Z"
+  },
+  {
+    "id": "msg16",
+    "conversationId": "conv11",
+    "senderId": "u11",
+    "senderName": "Pooja Gupta",
+    "receiverId": "u13",
+    "receiverName": "Aditya Menon",
+    "text": "Hey, are we still on for our SQL session?",
+    "timestamp": "2026-03-11T05:30:56.284Z"
+  },
+  {
+    "id": "msg17",
+    "conversationId": "conv4",
+    "senderId": "u6",
+    "senderName": "Anil Reddy",
+    "receiverId": "u11",
+    "receiverName": "Pooja Gupta",
+    "text": "Hey, are we still on for our Writing session?",
+    "timestamp": "2026-03-09T05:32:37.321Z"
+  },
+  {
+    "id": "msg18",
+    "conversationId": "conv4",
+    "senderId": "u13",
+    "senderName": "Aditya Menon",
+    "receiverId": "u18",
+    "receiverName": "Riya Bose",
+    "text": "Hey, are we still on for our Data Science session?",
+    "timestamp": "2026-03-08T19:37:31.275Z"
+  },
+  {
+    "id": "msg19",
+    "conversationId": "conv4",
+    "senderId": "u18",
+    "senderName": "Riya Bose",
+    "receiverId": "u8",
+    "receiverName": "Priya Nair",
+    "text": "Hey, are we still on for our Guitar session?",
+    "timestamp": "2026-03-11T11:13:41.779Z"
+  },
+  {
+    "id": "msg20",
+    "conversationId": "conv5",
+    "senderId": "u26",
+    "senderName": "Karan Rao",
+    "receiverId": "u12",
+    "receiverName": "Ravi Verma",
+    "text": "Hey, are we still on for our 3D Modeling session?",
+    "timestamp": "2026-03-09T08:12:45.221Z"
+  }
+]

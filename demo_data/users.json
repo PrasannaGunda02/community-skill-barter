@@ -1,0 +1,952 @@
+[
+  {
+    "id": "u1",
+    "fullName": "Priya Gupta",
+    "username": "priyagupta2",
+    "profilePhoto": "https://i.pravatar.cc/150?u=363",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Machine Learning"
+    ],
+    "skillsWanted": [
+      "Communication"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "Hindi"
+    ],
+    "rating": "3.1",
+    "completedExchanges": 16,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/priya",
+      "https://behance.net/priya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/priya"
+    }
+  },
+  {
+    "id": "u2",
+    "fullName": "Neha Gupta",
+    "username": "nehagupta44",
+    "profilePhoto": "https://i.pravatar.cc/150?u=464",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Node.js"
+    ],
+    "skillsWanted": [
+      "Communication",
+      "Public Speaking"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Kannada"
+    ],
+    "rating": "4.7",
+    "completedExchanges": 19,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/neha",
+      "https://behance.net/neha"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/neha"
+    }
+  },
+  {
+    "id": "u3",
+    "fullName": "Riya Rao",
+    "username": "riyarao16",
+    "profilePhoto": "https://i.pravatar.cc/150?u=661",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "3D Modeling",
+      "C++"
+    ],
+    "skillsWanted": [
+      "Web Development"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "Kannada",
+      "Gujarati"
+    ],
+    "rating": "3.9",
+    "completedExchanges": 13,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/riya",
+      "https://behance.net/riya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/riya"
+    }
+  },
+  {
+    "id": "u4",
+    "fullName": "Riya Menon",
+    "username": "riyamenon41",
+    "profilePhoto": "https://i.pravatar.cc/150?u=418",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Sales"
+    ],
+    "skillsWanted": [
+      "Java",
+      "Machine Learning",
+      "Illustration"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Marathi",
+      "Gujarati"
+    ],
+    "rating": "4.7",
+    "completedExchanges": 8,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/riya",
+      "https://behance.net/riya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/riya"
+    }
+  },
+  {
+    "id": "u5",
+    "fullName": "Dev Singh",
+    "username": "devsingh42",
+    "profilePhoto": "https://i.pravatar.cc/150?u=61",
+    "city": "Kochi",
+    "state": "Kerala",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Video Editing",
+      "Machine Learning"
+    ],
+    "skillsWanted": [
+      "UI/UX Design",
+      "Data Science",
+      "Personal Finance"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "English"
+    ],
+    "rating": "3.9",
+    "completedExchanges": 15,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/dev",
+      "https://behance.net/dev"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/dev"
+    }
+  },
+  {
+    "id": "u6",
+    "fullName": "Anil Reddy",
+    "username": "anilreddy59",
+    "profilePhoto": "https://i.pravatar.cc/150?u=442",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Writing",
+      "Web Development",
+      "Public Speaking"
+    ],
+    "skillsWanted": [
+      "Singing"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Gujarati"
+    ],
+    "rating": "4.4",
+    "completedExchanges": 14,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/anil",
+      "https://behance.net/anil"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/anil"
+    }
+  },
+  {
+    "id": "u7",
+    "fullName": "Priya Kumar",
+    "username": "priyakumar80",
+    "profilePhoto": "https://i.pravatar.cc/150?u=287",
+    "city": "Kochi",
+    "state": "Kerala",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Digital Marketing",
+      "Node.js"
+    ],
+    "skillsWanted": [
+      "Java",
+      "Animation"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Tamil"
+    ],
+    "rating": "3.8",
+    "completedExchanges": 2,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/priya",
+      "https://behance.net/priya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/priya"
+    }
+  },
+  {
+    "id": "u8",
+    "fullName": "Priya Nair",
+    "username": "priyanair37",
+    "profilePhoto": "https://i.pravatar.cc/150?u=584",
+    "city": "Delhi",
+    "state": "Delhi",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Docker",
+      "Data Science"
+    ],
+    "skillsWanted": [
+      "Spoken English",
+      "Docker"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "English"
+    ],
+    "rating": "3.4",
+    "completedExchanges": 17,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/priya",
+      "https://behance.net/priya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/priya"
+    }
+  },
+  {
+    "id": "u9",
+    "fullName": "Dev Pandey",
+    "username": "devpandey93",
+    "profilePhoto": "https://i.pravatar.cc/150?u=406",
+    "city": "Delhi",
+    "state": "Delhi",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Communication"
+    ],
+    "skillsWanted": [
+      "Singing",
+      "Python"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Bengali"
+    ],
+    "rating": "3.2",
+    "completedExchanges": 17,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/dev",
+      "https://behance.net/dev"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/dev"
+    }
+  },
+  {
+    "id": "u10",
+    "fullName": "Vikram Jain",
+    "username": "vikramjain12",
+    "profilePhoto": "https://i.pravatar.cc/150?u=958",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "3D Modeling",
+      "Communication"
+    ],
+    "skillsWanted": [
+      "Web Development",
+      "Public Speaking"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Bengali",
+      "Malayalam"
+    ],
+    "rating": "3.3",
+    "completedExchanges": 15,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/vikram",
+      "https://behance.net/vikram"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/vikram"
+    }
+  },
+  {
+    "id": "u11",
+    "fullName": "Pooja Gupta",
+    "username": "poojagupta17",
+    "profilePhoto": "https://i.pravatar.cc/150?u=549",
+    "city": "Kochi",
+    "state": "Kerala",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "SQL",
+      "Interior Design"
+    ],
+    "skillsWanted": [
+      "Painting",
+      "Data Science",
+      "SQL"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Hindi",
+      "Telugu"
+    ],
+    "rating": "4.3",
+    "completedExchanges": 2,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/pooja",
+      "https://behance.net/pooja"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/pooja"
+    }
+  },
+  {
+    "id": "u12",
+    "fullName": "Ravi Verma",
+    "username": "raviverma27",
+    "profilePhoto": "https://i.pravatar.cc/150?u=559",
+    "city": "Delhi",
+    "state": "Delhi",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Communication"
+    ],
+    "skillsWanted": [
+      "Machine Learning",
+      "Photography",
+      "AWS"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Bengali",
+      "Tamil"
+    ],
+    "rating": "3.5",
+    "completedExchanges": 8,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/ravi",
+      "https://behance.net/ravi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/ravi"
+    }
+  },
+  {
+    "id": "u13",
+    "fullName": "Aditya Menon",
+    "username": "adityamenon92",
+    "profilePhoto": "https://i.pravatar.cc/150?u=704",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Data Science",
+      "Python",
+      "React"
+    ],
+    "skillsWanted": [
+      "Cybersecurity"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "Kannada"
+    ],
+    "rating": "3.3",
+    "completedExchanges": 13,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/aditya",
+      "https://behance.net/aditya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/aditya"
+    }
+  },
+  {
+    "id": "u14",
+    "fullName": "Meera Reddy",
+    "username": "meerareddy36",
+    "profilePhoto": "https://i.pravatar.cc/150?u=886",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Cybersecurity"
+    ],
+    "skillsWanted": [
+      "Singing",
+      "Mobile App Dev",
+      "Communication"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Malayalam",
+      "Telugu"
+    ],
+    "rating": "3.1",
+    "completedExchanges": 18,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/meera",
+      "https://behance.net/meera"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/meera"
+    }
+  },
+  {
+    "id": "u15",
+    "fullName": "Rohan Rao",
+    "username": "rohanrao78",
+    "profilePhoto": "https://i.pravatar.cc/150?u=470",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Illustration",
+      "Web Development"
+    ],
+    "skillsWanted": [
+      "Web Development",
+      "C++",
+      "Python"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Hindi"
+    ],
+    "rating": "3.2",
+    "completedExchanges": 13,
+    "availability": "Weekends",
+    "portfolioLinks": [
+      "https://github.com/rohan",
+      "https://behance.net/rohan"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/rohan"
+    }
+  },
+  {
+    "id": "u16",
+    "fullName": "Vikram Chauhan",
+    "username": "vikramchauhan85",
+    "profilePhoto": "https://i.pravatar.cc/150?u=582",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Data Science",
+      "UI/UX Design",
+      "AWS"
+    ],
+    "skillsWanted": [
+      "Web Development"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Telugu"
+    ],
+    "rating": "3.5",
+    "completedExchanges": 1,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/vikram",
+      "https://behance.net/vikram"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/vikram"
+    }
+  },
+  {
+    "id": "u17",
+    "fullName": "Ravi Menon",
+    "username": "ravimenon40",
+    "profilePhoto": "https://i.pravatar.cc/150?u=455",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Web Development",
+      "Spoken English"
+    ],
+    "skillsWanted": [
+      "Machine Learning",
+      "Web Development",
+      "Interior Design"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Kannada",
+      "Marathi"
+    ],
+    "rating": "3.8",
+    "completedExchanges": 10,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/ravi",
+      "https://behance.net/ravi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/ravi"
+    }
+  },
+  {
+    "id": "u18",
+    "fullName": "Riya Bose",
+    "username": "riyabose65",
+    "profilePhoto": "https://i.pravatar.cc/150?u=745",
+    "city": "Kochi",
+    "state": "Kerala",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Guitar"
+    ],
+    "skillsWanted": [
+      "Python",
+      "AWS"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Bengali"
+    ],
+    "rating": "4.1",
+    "completedExchanges": 9,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/riya",
+      "https://behance.net/riya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/riya"
+    }
+  },
+  {
+    "id": "u19",
+    "fullName": "Aarohi Menon",
+    "username": "aarohimenon20",
+    "profilePhoto": "https://i.pravatar.cc/150?u=15",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Public Speaking",
+      "Sales",
+      "Communication"
+    ],
+    "skillsWanted": [
+      "Java"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Telugu",
+      "Bengali"
+    ],
+    "rating": "5.0",
+    "completedExchanges": 1,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/aarohi",
+      "https://behance.net/aarohi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/aarohi"
+    }
+  },
+  {
+    "id": "u20",
+    "fullName": "Aditya Nair",
+    "username": "adityanair44",
+    "profilePhoto": "https://i.pravatar.cc/150?u=292",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "C++",
+      "Singing",
+      "Cybersecurity"
+    ],
+    "skillsWanted": [
+      "Singing",
+      "UI/UX Design"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Bengali",
+      "Telugu"
+    ],
+    "rating": "4.0",
+    "completedExchanges": 12,
+    "availability": "Weekends",
+    "portfolioLinks": [
+      "https://github.com/aditya",
+      "https://behance.net/aditya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/aditya"
+    }
+  },
+  {
+    "id": "u21",
+    "fullName": "Nikhil Rao",
+    "username": "nikhilrao87",
+    "profilePhoto": "https://i.pravatar.cc/150?u=979",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Web Development",
+      "Sales"
+    ],
+    "skillsWanted": [
+      "Cybersecurity"
+    ],
+    "experienceLevel": "Expert",
+    "languagesSpoken": [
+      "Telugu"
+    ],
+    "rating": "4.6",
+    "completedExchanges": 16,
+    "availability": "Weekends",
+    "portfolioLinks": [
+      "https://github.com/nikhil",
+      "https://behance.net/nikhil"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/nikhil"
+    }
+  },
+  {
+    "id": "u22",
+    "fullName": "Rahul Mehta",
+    "username": "rahulmehta64",
+    "profilePhoto": "https://i.pravatar.cc/150?u=780",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Digital Marketing",
+      "Web Development"
+    ],
+    "skillsWanted": [
+      "Web Development",
+      "Writing",
+      "React"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Bengali"
+    ],
+    "rating": "3.7",
+    "completedExchanges": 1,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/rahul",
+      "https://behance.net/rahul"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/rahul"
+    }
+  },
+  {
+    "id": "u23",
+    "fullName": "Vikram Pandey",
+    "username": "vikrampandey50",
+    "profilePhoto": "https://i.pravatar.cc/150?u=579",
+    "city": "Kochi",
+    "state": "Kerala",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Data Science",
+      "Java"
+    ],
+    "skillsWanted": [
+      "Public Speaking",
+      "Mobile App Dev"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "Malayalam"
+    ],
+    "rating": "4.4",
+    "completedExchanges": 3,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/vikram",
+      "https://behance.net/vikram"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/vikram"
+    }
+  },
+  {
+    "id": "u24",
+    "fullName": "Priya Bose",
+    "username": "priyabose70",
+    "profilePhoto": "https://i.pravatar.cc/150?u=238",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Cybersecurity",
+      "Mobile App Dev"
+    ],
+    "skillsWanted": [
+      "Photography",
+      "Sales",
+      "Time Management"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "Tamil"
+    ],
+    "rating": "4.6",
+    "completedExchanges": 9,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/priya",
+      "https://behance.net/priya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/priya"
+    }
+  },
+  {
+    "id": "u25",
+    "fullName": "Pooja Sharma",
+    "username": "poojasharma89",
+    "profilePhoto": "https://i.pravatar.cc/150?u=627",
+    "city": "Delhi",
+    "state": "Delhi",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "3D Modeling",
+      "Communication"
+    ],
+    "skillsWanted": [
+      "Guitar",
+      "Illustration"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "English",
+      "Hindi"
+    ],
+    "rating": "3.8",
+    "completedExchanges": 2,
+    "availability": "Evenings",
+    "portfolioLinks": [
+      "https://github.com/pooja",
+      "https://behance.net/pooja"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/pooja"
+    }
+  },
+  {
+    "id": "u26",
+    "fullName": "Karan Rao",
+    "username": "karanrao26",
+    "profilePhoto": "https://i.pravatar.cc/150?u=109",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "3D Modeling",
+      "Python",
+      "SQL"
+    ],
+    "skillsWanted": [
+      "C++",
+      "Graphic Design",
+      "Yoga"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Telugu",
+      "Kannada"
+    ],
+    "rating": "4.0",
+    "completedExchanges": 7,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/karan",
+      "https://behance.net/karan"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/karan"
+    }
+  },
+  {
+    "id": "u27",
+    "fullName": "Ravi Pandey",
+    "username": "ravipandey41",
+    "profilePhoto": "https://i.pravatar.cc/150?u=862",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Sales",
+      "Guitar",
+      "Yoga"
+    ],
+    "skillsWanted": [
+      "Web Development"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Hindi",
+      "English"
+    ],
+    "rating": "3.8",
+    "completedExchanges": 12,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/ravi",
+      "https://behance.net/ravi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/ravi"
+    }
+  },
+  {
+    "id": "u28",
+    "fullName": "Aditya Patel",
+    "username": "adityapatel69",
+    "profilePhoto": "https://i.pravatar.cc/150?u=427",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Mobile App Dev",
+      "Data Science",
+      "Public Speaking"
+    ],
+    "skillsWanted": [
+      "Photography",
+      "Machine Learning"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Gujarati",
+      "Tamil"
+    ],
+    "rating": "3.3",
+    "completedExchanges": 19,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/aditya",
+      "https://behance.net/aditya"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/aditya"
+    }
+  },
+  {
+    "id": "u29",
+    "fullName": "Ravi Reddy",
+    "username": "ravireddy39",
+    "profilePhoto": null,
+    "city": "Delhi",
+    "state": "Delhi",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Node.js",
+      "Python",
+      "Machine Learning"
+    ],
+    "skillsWanted": [
+      "Web Development",
+      "SQL",
+      "Java"
+    ],
+    "experienceLevel": "Intermediate",
+    "languagesSpoken": [
+      "Tamil",
+      "English"
+    ],
+    "rating": "3.1",
+    "completedExchanges": 0,
+    "availability": "Flexible",
+    "portfolioLinks": [
+      "https://github.com/ravi",
+      "https://behance.net/ravi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/ravi"
+    }
+  },
+  {
+    "id": "u30",
+    "fullName": "Ravi Nair",
+    "username": "ravinair44",
+    "profilePhoto": "https://i.pravatar.cc/150?u=252",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "bio": "Passionate about learning and teaching. Experienced in my field and looking to connect with like-minded individuals.",
+    "skillsOffered": [
+      "Painting",
+      "Mobile App Dev",
+      "Machine Learning"
+    ],
+    "skillsWanted": [
+      "Data Science"
+    ],
+    "experienceLevel": "Beginner",
+    "languagesSpoken": [
+      "English",
+      "Hindi"
+    ],
+    "rating": "4.2",
+    "completedExchanges": 15,
+    "availability": "Weekdays",
+    "portfolioLinks": [
+      "https://github.com/ravi",
+      "https://behance.net/ravi"
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/in/ravi"
+    }
+  }
+]

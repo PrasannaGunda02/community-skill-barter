@@ -1,0 +1,73 @@
+﻿
+> antigravity@1.0.0 dev
+> node index.js
+
+node.exe : node:intern
+al/modules/cjs/loader:
+1478
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (node:inter   
+ nal/modules/cjs/l    
+oader:1478:String    
+) [], RemoteExcep    
+tion
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  throw err;
+  ^
+
+Error: Cannot find 
+module 'C:\Users\prasa
+\.gemini\antigravity\s
+cratch\community-skill
+-barter\frontend\index
+.js'
+    at Module._resolve
+Filename (node:interna
+l/modules/cjs/loader:1
+475:15)
+    at 
+wrapResolveFilename (n
+ode:internal/modules/c
+js/loader:1048:27)
+    at defaultResolveI
+mplForCJSLoading (node
+:internal/modules/cjs/
+loader:1072:10)
+    at resolveForCJSWi
+thHooks (node:internal
+/modules/cjs/loader:10
+93:12)
+    at Module._load (n
+ode:internal/modules/c
+js/loader:1261:25)
+    at wrapModuleLoad 
+(node:internal/modules
+/cjs/loader:255:19)
+    at Module.executeU
+serEntryPoint [as 
+runMain] (node:interna
+l/modules/run_main:154
+:5)
+    at node:internal/m
+ain/run_main_module:33
+:47 {
+  code: 
+'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v25.8.1

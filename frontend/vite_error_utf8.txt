@@ -1,0 +1,108 @@
+﻿node.exe : [33mThe 
+CJS build of Vite's 
+Node API is 
+deprecated. See https:
+//vite.dev/guide/troub
+leshooting.html#vite-c
+js-node-api-deprecated
+ for more 
+details.[39m
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([33mThe C   
+ JS bu...e details    
+.[39m:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m372[22m[2m[0m ms[22m
+
+  [32mΓ₧£[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32mΓ₧£[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  Γ₧£[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+(node:9692) Warning: 
+Failed to load the ES 
+module: C:\Users\prasa
+\.gemini\antigravity\s
+cratch\community-skill
+-barter\frontend\postc
+ss.config.js. Make 
+sure to set "type": 
+"module" in the 
+nearest package.json 
+file or use the .mjs 
+extension.
+(Use `node 
+--trace-warnings ...` 
+to show where the 
+warning was created)
+[Failed to load 
+PostCSS config: 
+Failed to load 
+PostCSS config 
+(searchPath: C:/Users/
+prasa/.gemini/antigrav
+ity/scratch/community-
+skill-barter/frontend)
+: [SyntaxError] 
+Unexpected token 
+'export'
+C:\Users\prasa\.gemini
+\antigravity\scratch\c
+ommunity-skill-barter\
+frontend\postcss.confi
+g.js:1
+export default {
+^^^^^^
+
+SyntaxError: 
+Unexpected token 
+'export'
+    at wrapSafe (node:
+internal/modules/cjs/l
+oader:1762:18)
+    at 
+Module._compile (node:
+internal/modules/cjs/l
+oader:1803:20)
+    at Object..js (nod
+e:internal/modules/cjs
+/loader:1969:10)
+    at Module.load (no
+de:internal/modules/cj
+s/loader:1552:32)
+    at Module._load (n
+ode:internal/modules/c
+js/loader:1354:12)
+    at wrapModuleLoad 
+(node:internal/modules
+/cjs/loader:255:19)
+    at loadCJSModuleWi
+thModuleLoad (node:int
+ernal/modules/esm/tran
+slators:325:3)
+    at ModuleWrap.<ano
+nymous> (node:internal
+/modules/esm/translato
+rs:230:7)
+    at ModuleJob.run (
+node:internal/modules/
+esm/module_job:430:25)
+    at async node:inte
+rnal/modules/esm/loade
+r:639:26]
+
+Node.js v25.8.1
